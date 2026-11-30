@@ -27,11 +27,6 @@ To create a production build:
 npm run build
 ```
 
----
-## Start with One Command (Docker)
-
-```bash
-docker compose up --build
 
 ## Three Voice Input Channels
 
